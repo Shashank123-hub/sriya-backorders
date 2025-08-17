@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sriya.AI — No More Backorders</title>
+  <meta name="description" content="Order-to-Cash precision with Sriya’s Large Numerical Models (LNMs) powered by SXI++. Prevent backorders and raise order execution using structured-data AI that runs on CPUs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    .gradient-hero { background: radial-gradient(1200px 600px at 20% -10%, rgba(99,102,241,0.35), transparent), linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 35%, #0ea5e9 100%); }
+    .glass { background: rgba(255,255,255,0.08); backdrop-filter: blur(8px); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,6,23,0.12); }
+    /* Reveal on scroll */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    /* Hover lift */
+    .lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .lift:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(2,6,23,.12); }
+    /* Shimmer underline */
+    .u-ink { position: relative; display: inline-block; }
+    .u-ink::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: linear-gradient(90deg, #38bdf8, #818cf8, #38bdf8); background-size: 200% 100%; animation: ink 4s linear infinite; }
+    @keyframes ink { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    /* Countup style */
+    .stat { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- NAV -->
+  <header class="gradient-hero text-white">
+    <div class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-white/10 flex items-center justify-center ring-1 ring-white/20">
+          <span class="text-lg font-extrabold tracking-tight">S</span>
+        </div>
+        <span class="font-semibold tracking-wide">SRIYA.AI</span>
+      </div>
+      <nav class="hidden sm:flex items-center gap-6 text-sm">
+        <a href="#problem" class="hover:underline">Problem</a>
+        <a href="#why" class="hover:underline">Why Legacy Fails</a>
+        <a href="#solution" class="hover:underline">How It Works</a>
+        <a href="#outcomes" class="hover:underline">Outcome Bands</a>
+        <a href="#proof" class="hover:underline">Proof</a>
+        <a href="#faq" class="hover:underline">FAQ</a>
+        <a href="#cta" class="hover:underline">Start a Pilot</a>
+      </nav>
+    </div>
+
+    <!-- HERO -->
+    <section class="max-w-7xl mx-auto px-6 pb-16 pt-10 sm:pt-16">
+      <div class="grid md:grid-cols-12 items-center gap-8">
+        <div class="md:col-span-7 reveal">
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">No More Backorders</h1>
+          <p class="mt-3 text-xl/8 text-white/90">Execution without excuses — predict, prevent, and fulfill with <span class="font-semibold u-ink">Large Numerical Models (LNMs)</span> powered by <span class="font-semibold">SXI++</span>.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#cta" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90 lift">Start a Pilot</a>
+            <a href="#proof" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10 lift">Accuracy Sandbox</a>
+          </div>
+          <p class="mt-4 text-sm text-white/70">Structured-data AI that runs on CPUs, not GPUs. Explainable. Actionable.</p>
+        </div>
+        <div class="md:col-span-5 reveal">
+          <div class="glass rounded-2xl p-6 ring-1 ring-white/15">
+            <h3 class="text-base font-semibold tracking-wide uppercase text-white/80">O2C KPIs — at a glance</h3>
+            <div class="mt-4 grid grid-cols-3 gap-4">
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-2xl font-extrabold stat" data-count="99.13">0</div>
+                <div class="text-xs text-white/80">No-Backorder rate (SXI &gt; 2.77)</div>
+              </div>
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-2xl font-extrabold stat" data-count="69.69">0</div>
+                <div class="text-xs text-white/80">Order execution (SXI &gt; 2.2)</div>
+              </div>
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-2xl font-extrabold">R²≈1.0</div>
+                <div class="text-xs text-white/80">SXI ↔ outcome correlation</div>
+              </div>
+            </div>
+            <p class="mt-3 text-[11px] leading-5 text-white/70">Metrics from Sriya O2C evaluations; thresholds turn into actions for planning, stocking, and fulfillment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- SECTION: Problem & Stakes -->
+  <section id="problem" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-12 gap-10 items-start">
+      <div class="md:col-span-6 reveal">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Problem</h2>
+        <p class="mt-3 text-slate-600">Backorders erode trust and margins. Order execution misses ripple across finance, logistics, and customer experience. Legacy planning tools learn slowly, struggle with signal drift, and rarely translate predictions into <em>clear actions</em>.</p>
+      </div>
+      <div class="md:col-span-6 reveal">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift">
+            <div class="text-sm font-semibold text-slate-600">What’s at stake</div>
+            <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+              <li>Lost revenue from stockouts &amp; churn</li>
+              <li>Carrying costs from over-ordering</li>
+              <li>Lower customer satisfaction &amp; trust</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift">
+            <div class="text-sm font-semibold text-slate-600">Where tools break</div>
+            <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+              <li>Siloed rules &amp; slow learning loops</li>
+              <li>Black-box scores without thresholds</li>
+              <li>GPU-heavy infra that doesn’t scale ops</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Why Legacy Fails (quick comp table) -->
+  <section id="why" class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">Why Legacy Fails</h2>
+      <div class="mt-6 overflow-x-auto reveal">
+        <table class="w-full text-left text-sm">
+          <thead>
+            <tr class="text-slate-600">
+              <th class="py-2 pr-4 font-semibold">Capability</th>
+              <th class="py-2 pr-4 font-semibold">Legacy Planning / BI</th>
+              <th class="py-2 pr-4 font-semibold">Sriya (LNMs + SXI++)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <td class="py-2 pr-4">Accuracy</td>
+              <td class="py-2 pr-4">Static rules, drift</td>
+              <td class="py-2 pr-4">95–99% predictive accuracy</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-4">Explainability</td>
+              <td class="py-2 pr-4">Opaque scores</td>
+              <td class="py-2 pr-4">SXI thresholds map to actions</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-4">Infra cost</td>
+              <td class="py-2 pr-4">GPU-heavy</td>
+              <td class="py-2 pr-4">CPU-friendly</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: How it works -->
+  <section id="solution" class="bg-slate-50 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-12 gap-10 items-start">
+        <!-- LEFT: Steps -->
+        <div class="md:col-span-6 reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">How it works</h2>
+          <ol class="mt-4 space-y-3 text-slate-700 text-sm list-decimal pl-5">
+            <li><span class="font-semibold">Unify your tables.</span> Clean joins across orders, items, inventory, lead times, and fulfillment.</li>
+            <li><span class="font-semibold">Compute SXI.</span> Ensemble converts many variables into one score per line/SKU‑site.</li>
+            <li><span class="font-semibold">Apply thresholds.</span> Scores map to actions: initial order quantities, safety stock, rollout sequencing.</li>
+            <li><span class="font-semibold">Close the loop.</span> Reinforcement updates keep decisions aligned to outcomes.</li>
+          </ol>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl border border-slate-200 p-5 shadow-soft bg-white lift">
+              <div class="text-sm font-semibold text-slate-700">Example thresholds</div>
+              <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+                <li><span class="font-medium">SXI &gt; 2.77</span> → 99.13% items avoid backorder</li>
+                <li><span class="font-medium">SXI &gt; 2.2</span> → 69.69% order execution</li>
+              </ul>
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-5 shadow-soft bg-white lift">
+              <div class="text-sm font-semibold text-slate-700">Operational levers</div>
+              <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+                <li>Safety stock allocation by SXI bands</li>
+                <li>Contracting &amp; vendor mix by risk</li>
+                <li>Rollout sequencing by demand zone</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- RIGHT: Step Output Preview (pairs with left steps) -->
+        <div class="md:col-span-6 reveal">
+          <div class="rounded-2xl border border-slate-200 p-6 shadow-soft bg-white">
+            <h3 class="text-base font-semibold text-slate-700">Step-by-step output</h3>
+            <ol class="mt-3 text-sm text-slate-700 space-y-3">
+              <li><span class="font-semibold">Unify →</span> Validated O2C schema: <code>orders</code>, <code>items</code>, <code>inventory</code>, <code>vendors</code>, <code>shipments</code>.</li>
+              <li><span class="font-semibold">Compute →</span> SXI per <code>SKU×site</code> with confidence bands (A/B/C).</li>
+              <li><span class="font-semibold">Apply →</span> Auto‑generated playbook: EOQ, safety stock, sequencing by SXI band.</li>
+              <li><span class="font-semibold">Close →</span> Weekly delta: band migration, realized backorders, execution rate.</li>
+            </ol>
+            <div class="mt-5 grid grid-cols-3 gap-4">
+              <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+                <div class="text-xs text-slate-600">Band A</div>
+                <div class="text-2xl font-extrabold text-slate-900">≥ 2.77</div>
+                <div class="text-[11px] text-slate-600">No‑backorder 99.13%</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+                <div class="text-xs text-slate-600">Band B</div>
+                <div class="text-2xl font-extrabold text-slate-900">2.2–2.77</div>
+                <div class="text-[11px] text-slate-600">Execution 69.69%</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+                <div class="text-xs text-slate-600">Band C</div>
+                <div class="text-2xl font-extrabold text-slate-900">&lt; 2.2</div>
+                <div class="text-[11px] text-slate-600">Expedite / buffer</div>
+              </div>
+            </div>
+            <p class="mt-3 text-[11px] text-slate-500">These tiles mirror the thresholds on the left and drive the same actions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Outcome Bands -->
+  <section id="outcomes" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="reveal">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Outcome Bands</h2>
+      <p class="mt-2 text-slate-600 text-sm">SXI bands make planning repeatable. Assign actions to bands and monitor movement week over week.</p>
+    </div>
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+      <div class="rounded-2xl p-6 shadow-soft ring-1 ring-slate-200 bg-white reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band A — SXI ≥ 2.77</div>
+        <p class="mt-1 text-sm text-slate-600">99.13% no-backorder. Aggressive allocation, normal safety stock.</p>
+      </div>
+      <div class="rounded-2xl p-6 shadow-soft ring-1 ring-slate-200 bg-white reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band B — 2.2 ≤ SXI &lt; 2.77</div>
+        <p class="mt-1 text-sm text-slate-600">69.69% execution. Prioritize sequencing. Monitor vendor mix.</p>
+      </div>
+      <div class="rounded-2xl p-6 shadow-soft ring-1 ring-slate-200 bg-white reveal lift">
+        <div class="text-sm font-semibold text-slate-700">Band C — SXI &lt; 2.2</div>
+        <p class="mt-1 text-sm text-slate-600">Risk of backorders. Raise buffer; trigger expedites or substitutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Proof -->
+  <section id="proof" class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-12 gap-10">
+      <!-- LEFT: Threshold table -->
+      <div class="md:col-span-6 reveal">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Proof</h2>
+        <p class="mt-2 text-slate-600 text-sm">In O2C datasets evaluated by Sriya, SXI thresholds aligned tightly with outcomes. Example rules below are illustrative and will be recalibrated on your data during a pilot.</p>
+        <div class="mt-4 overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead>
+              <tr class="text-slate-600">
+                <th class="py-2 pr-4 font-semibold">Signal</th>
+                <th class="py-2 pr-4 font-semibold">Threshold</th>
+                <th class="py-2 pr-4 font-semibold">Implication</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="py-2 pr-4">FOR3</td>
+                <td class="py-2 pr-4">&gt; 0.2345</td>
+                <td class="py-2 pr-4">No backorders expected</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4">SAL9</td>
+                <td class="py-2 pr-4">&gt; 0.428</td>
+                <td class="py-2 pr-4">Potential backorders</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4">Order cycle time</td>
+                <td class="py-2 pr-4">&lt; 161.525 b/s</td>
+                <td class="py-2 pr-4">Execution likely</td>
+              </tr>
+              <tr>
+                <td class="py-2 pr-4">Payment fee</td>
+                <td class="py-2 pr-4">&lt; $1.896</td>
+                <td class="py-2 pr-4">Incomplete order risk</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-3 text-[11px] text-slate-500">*Threshold names/values are placeholders from sample analyses; your production values will differ.</p>
+      </div>
+      <!-- RIGHT: Metrics that reference the same thresholds -->
+      <div class="md:col-span-6 reveal">
+        <div class="rounded-2xl border border-slate-200 p-6 shadow-soft bg-white">
+          <h3 class="text-base font-semibold text-slate-700">Outcomes from the thresholds</h3>
+          <div class="mt-4 grid grid-cols-3 gap-4">
+            <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+              <div class="text-xs text-slate-600">No‑Backorder (SXI ≥ 2.77)</div>
+              <div class="text-2xl font-extrabold text-slate-900 stat" data-count="99.13">0</div>
+              <div class="text-[11px] text-slate-600">percent</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+              <div class="text-xs text-slate-600">Execution (SXI ≥ 2.2)</div>
+              <div class="text-2xl font-extrabold text-slate-900 stat" data-count="69.69">0</div>
+              <div class="text-[11px] text-slate-600">percent</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200">
+              <div class="text-xs text-slate-600">SXI ↔ Outcome</div>
+              <div class="text-2xl font-extrabold text-slate-900">≈1.0</div>
+              <div class="text-[11px] text-slate-600">correlation (R²)</div>
+            </div>
+          </div>
+          <p class="mt-3 text-[11px] text-slate-500">These KPIs are derived directly from the table on the left for easy visual scanning.</p>
+          <div class="mt-6">
+            <h4 class="text-sm font-semibold text-slate-700">Customer voice</h4>
+            <blockquote class="mt-2 text-slate-700 text-sm">
+              “SXI thresholds gave us repeatable levers — our backorders dropped and execution stabilized within two sprints.”
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: FAQ -->
+  <section id="faq" class="bg-slate-50 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight reveal">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-4">
+        <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift reveal">
+          <summary class="font-semibold cursor-pointer">Do you need GPUs?</summary>
+          <p class="mt-2 text-sm text-slate-600">No. LNMs and SXI++ are CPU-friendly for day‑to‑day operations.</p>
+        </details>
+        <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift reveal">
+          <summary class="font-semibold cursor-pointer">Is it explainable?</summary>
+          <p class="mt-2 text-sm text-slate-600">Yes. Scores map to thresholds and decision trees that are auditable.</p>
+        </details>
+        <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift reveal">
+          <summary class="font-semibold cursor-pointer">How fast is a pilot?</summary>
+          <p class="mt-2 text-sm text-slate-600">A few days with representative O2C tables; sandbox shows uplift curves.</p>
+        </details>
+        <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white lift reveal">
+          <summary class="font-semibold cursor-pointer">What about data privacy?</summary>
+          <p class="mt-2 text-sm text-slate-600">Structured, numeric data only; pilots keep data scoped and access‑controlled.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="gradient-hero text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-8 reveal">
+          <h2 class="text-3xl font-extrabold">Ready to ship what you promise?</h2>
+          <p class="mt-2 text-white/85">Run a blind pilot on last quarter’s O2C data. We’ll compute SXI, set thresholds, and show uplift in the sandbox.</p>
+        </div>
+        <div class="md:col-span-4 reveal">
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:sk@sriyaai.com?subject=Sriya%20O2C%20Pilot" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90 lift">Start a Pilot</a>
+            <a href="https://sriya.ai/O2C.html" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10 lift">Learn More</a>
+          </div>
+          <p class="mt-2 text-[11px] text-white/70">Privacy-first. CPU‑efficient. Explainable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-white/70">© 2025 Sriya.AI - Confidential Business Document</div>
+      <div class="text-sm text-white/70">This document contains proprietary information and is intended for authorized recipients only.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Count-up stats
+    function animateCount(el) {
+      const target = parseFloat(el.dataset.count || "0");
+      const suffix = el.dataset.suffix || "%";
+      let start = 0;
+      const dur = 1200;
+      const t0 = performance.now();
+      function frame(t){
+        const p = Math.min(1, (t - t0) / dur);
+        const val = (start + (target - start) * p).toFixed(2);
+        el.textContent = val + suffix;
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    const statObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting){
+          animateCount(e.target);
+          statObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.stat').forEach(el => statObserver.observe(el));
+  </script>
+</body>
+</html>
